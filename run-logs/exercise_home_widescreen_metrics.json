@@ -1,0 +1,133 @@
+{
+  "viewport": {
+    "width": 2560,
+    "height": 1440,
+    "devicePixelRatio": 1.0000000149011612
+  },
+  "title": "如意金股 - RuyiDailyStockAnalysis",
+  "slots": {
+    "shell": {
+      "x": 0,
+      "y": 0,
+      "width": 2560,
+      "height": 1440,
+      "right": 2560,
+      "bottom": 1440
+    },
+    "desktopNav": {
+      "x": 20,
+      "y": 32,
+      "width": 136,
+      "height": 572,
+      "right": 156,
+      "bottom": 604
+    },
+    "main": {
+      "x": 156,
+      "y": 16,
+      "width": 2384,
+      "height": 1408,
+      "right": 2540,
+      "bottom": 1424
+    },
+    "dashboard": {
+      "x": 168,
+      "y": 16,
+      "width": 2372,
+      "height": 1408,
+      "right": 2540,
+      "bottom": 1424
+    },
+    "topbar": {
+      "x": 168,
+      "y": 16,
+      "width": 2372,
+      "height": 64,
+      "right": 2540,
+      "bottom": 80
+    },
+    "contentRow": {
+      "x": 168,
+      "y": 80,
+      "width": 2372,
+      "height": 1344,
+      "right": 2540,
+      "bottom": 1424
+    },
+    "watchlist": {
+      "x": 168,
+      "y": 80,
+      "width": 288,
+      "height": 1344,
+      "right": 456,
+      "bottom": 1424
+    },
+    "reportScroll": {
+      "x": 456,
+      "y": 80,
+      "width": 2084,
+      "height": 1344,
+      "right": 2540,
+      "bottom": 1424
+    },
+    "reportLayout": {
+      "x": 480,
+      "y": 132,
+      "width": 2030,
+      "height": 430,
+      "right": 2510,
+      "bottom": 562
+    },
+    "reportMain": {
+      "x": 480,
+      "y": 132,
+      "width": 1722,
+      "height": 333,
+      "right": 2202,
+      "bottom": 465
+    },
+    "reportRail": {
+      "x": 2222,
+      "y": 132,
+      "width": 288,
+      "height": 430,
+      "right": 2510,
+      "bottom": 562
+    }
+  },
+  "computed": {
+    "shellOverflow": "hidden",
+    "bodyOverflow": "visible",
+    "htmlOverflow": "visible",
+    "reportOverflowX": "hidden",
+    "reportOverflowY": "auto",
+    "reportGridTemplateColumns": "1722.4px 288px"
+  },
+  "scrollState": {
+    "pageScrollableY": false,
+    "pageScrollableX": false,
+    "reportScrollableY": true,
+    "reportScrollableX": false,
+    "htmlClient": {
+      "width": 2560,
+      "height": 1440,
+      "scrollWidth": 2560,
+      "scrollHeight": 1440
+    },
+    "bodyClient": {
+      "width": 2560,
+      "height": 1440,
+      "scrollWidth": 2560,
+      "scrollHeight": 1440
+    },
+    "reportClient": {
+      "width": 2078,
+      "height": 1344,
+      "scrollWidth": 2078,
+      "scrollHeight": 1480
+    }
+  },
+  "hasFrontendNotBuilt": false,
+  "screenshot": "C:\\Users\\17146\\Desktop\\生产实习\\RuyiDailyStockAnalysis\\run-logs\\screenshots\\exercise_home_widescreen_2560x1440.png",
+  "console": []
+}

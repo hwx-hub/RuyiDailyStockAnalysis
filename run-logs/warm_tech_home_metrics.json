@@ -1,0 +1,13 @@
+{
+  "title": "如意金股 - RuyiDailyStockAnalysis",
+  "theme": "dark",
+  "primary": "38 96% 58%",
+  "background": "232 32% 6%",
+  "bodyBackground": "radial-gradient(circle at 14% 0px, rgba(251, 175, 45, 0.18), rgba(0, 0, 0, 0) 512px), radial-gradient(circle at 88% 8%, rgba(245, 102, 126, 0.12), rgba(0, 0, 0, 0) 448px), radial-gradient(circle at 62% 98%, rgba(10, 205, 235, 0.08), rgba(0, 0, 0, 0) 544px), linear-gradient(135deg, rgb(9, 10, 17), rgb(12, 15, 23) 48%, rgb(28, 19, 13))",
+  "hasShellPanel": true,
+  "hasCommandBar": true,
+  "hasReportHero": true,
+  "frontendNotBuilt": false,
+  "screenshot": "C:\\Users\\17146\\Desktop\\生产实习\\RuyiDailyStockAnalysis\\run-logs\\screenshots\\warm_tech_home.png",
+  "console": []
+}

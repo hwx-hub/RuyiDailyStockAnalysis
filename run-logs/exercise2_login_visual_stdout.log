@@ -1,0 +1,71 @@
+2026-07-17 15:22:24 | INFO     | root | src\logging_config.py:188 | 日志系统初始化完成，日志目录: logs
+2026-07-17 15:22:24 | INFO     | root | src\logging_config.py:189 | 常规日志: logs\stock_analysis_20260717.log
+2026-07-17 15:22:24 | INFO     | root | src\logging_config.py:190 | 调试日志: logs\stock_analysis_debug_20260717.log
+2026-07-17 15:22:24 | INFO     | __main__ | main.py:1273 | ============================================================
+2026-07-17 15:22:24 | INFO     | __main__ | main.py:1274 | A股自选股智能分析系统 启动
+2026-07-17 15:22:24 | INFO     | __main__ | main.py:1275 | 运行时间: 2026-07-17 15:22:24
+2026-07-17 15:22:24 | INFO     | __main__ | main.py:1276 | ============================================================
+2026-07-17 15:22:24 | WARNING  | __main__ | main.py:1281 | 未配置 STOCK_LIST。请设置至少一个股票代码，例如：600519,hk00700,AAPL。
+2026-07-17 15:22:24 | WARNING  | __main__ | main.py:1281 | 未配置 Tushare Token，将使用其他数据源
+2026-07-17 15:22:24 | WARNING  | __main__ | main.py:1281 | 未配置任何可用的 AI 模型接入。请至少配置 ANSPIRE_API_KEYS、AIHUBMIX_KEY、GEMINI_API_KEY、ANTHROPIC_API_KEY、OPENAI_API_KEY 或 DEEPSEEK_API_KEY 中的一个，或配置 LITELLM_CONFIG / LLM_CHANNELS 可用模型渠道。
+2026-07-17 15:22:24 | WARNING  | __main__ | main.py:1281 | 未配置通知渠道，将不发送推送通知
+2026-07-17 15:22:24 | INFO     | src.webui_frontend | src\webui_frontend.py:199 | 检测到可直接复用的前端静态产物，跳过运行时自动构建: C:\Users\17146\Desktop\生产实习\RuyiDailyStockAnalysis\static\index.html
+2026-07-17 15:22:29 | WARNING  | src.core.trading_calendar | src\core\trading_calendar.py:35 | exchange-calendars not installed; trading day check disabled. Run: pip install exchange-calendars
+2026-07-17 15:22:30 | INFO     | uvicorn.error | .venv\Lib\site-packages\uvicorn\server.py:91 | Started server process [59812]
+2026-07-17 15:22:30 | INFO     | uvicorn.error | .venv\Lib\site-packages\uvicorn\lifespan\on.py:48 | Waiting for application startup.
+2026-07-17 15:22:30 | INFO     | uvicorn.error | .venv\Lib\site-packages\uvicorn\lifespan\on.py:62 | Application startup complete.
+2026-07-17 15:22:30 | INFO     | uvicorn.error | .venv\Lib\site-packages\uvicorn\server.py:222 | Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+2026-07-17 15:22:30 | INFO     | __main__ | main.py:1109 | FastAPI 服务已启动: http://127.0.0.1:8001
+2026-07-17 15:22:30 | INFO     | __main__ | main.py:1379 | 模式: 仅 Web 服务
+2026-07-17 15:22:30 | INFO     | __main__ | main.py:1380 | Web 服务运行中: http://127.0.0.1:8001
+2026-07-17 15:22:30 | INFO     | __main__ | main.py:1381 | 通过 /api/v1/analysis/analyze 接口触发分析
+2026-07-17 15:22:30 | INFO     | __main__ | main.py:1382 | API 文档: http://127.0.0.1:8001/docs
+2026-07-17 15:22:30 | INFO     | __main__ | main.py:1383 | 按 Ctrl+C 退出...
+2026-07-17 15:22:44 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:53066 - "GET /api/health HTTP/1.1" 200
+2026-07-17 15:23:08 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:62648 - "GET /login HTTP/1.1" 200
+2026-07-17 15:23:08 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:62648 - "GET /assets/index-oI-L4gFA.js HTTP/1.1" 200
+2026-07-17 15:23:08 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:63117 - "GET /assets/vendor-react-BzB2o5Ol.js HTTP/1.1" 200
+2026-07-17 15:23:08 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:56284 - "GET /assets/vendor-DfNvL7Zg.js HTTP/1.1" 200
+2026-07-17 15:23:08 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:64869 - "GET /assets/vendor-icons-CihqzO6D.js HTTP/1.1" 200
+2026-07-17 15:23:08 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:53509 - "GET /assets/vendor-router-DUil8rt8.js HTTP/1.1" 200
+2026-07-17 15:23:08 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:53042 - "GET /assets/index-RcMrLXWt.css HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:53042 - "GET /api/v1/auth/status HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:63117 - "GET /favicon.ico HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:63117 - "GET /brand/icon.svg HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:53042 - "GET /assets/HomePage-D88c6uzw.js HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:56284 - "GET /assets/EmptyState-C57jPkG0.js HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:62648 - "GET /assets/InlineAlert-538W9941.js HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:53509 - "GET /assets/reportLanguage-CjCKbJql.js HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:63117 - "GET /assets/Button-CVPbnWEz.js HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:64869 - "GET /assets/DashboardStateBlock-DORQ3qXM.js HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:64869 - "GET /assets/StockAutocomplete-Dcs0wHcG.js HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:63117 - "GET /assets/vendor-markdown-D_i7slVd.js HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:56284 - "GET /assets/decisionAction-ZTeZCsX1.js HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:53509 - "GET /assets/Card-DpRGdDSp.js HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:62648 - "GET /assets/Badge-CSt0ROhP.js HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:53042 - "GET /assets/Tooltip-s6hRcD47.js HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:53509 - "GET /assets/marketPhase-CFwblj6S.js HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:64869 - "GET /assets/Input-CHb_7C7x.js HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:56284 - "GET /api/v1/alphasift/status HTTP/1.1" 200
+2026-07-17 15:23:09 | INFO     | src.agent.skills.base | src\agent\skills\base.py:360 | Loaded 15 built-in skills from C:\Users\17146\Desktop\生产实习\RuyiDailyStockAnalysis\strategies
+2026-07-17 15:23:09 | INFO     | src.agent.factory | src\agent\factory.py:236 | [AgentFactory] SkillManager prototype cached (15 skills)
+2026-07-17 15:23:10 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:53509 - "GET /api/v1/agent/skills HTTP/1.1" 200
+2026-07-17 15:23:10 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:56284 - "GET /stocks.index.json?_t=495631 HTTP/1.1" 200
+2026-07-17 15:23:10 | INFO     | src.services.task_queue | src\services\task_queue.py:202 | [TaskQueue] 初始化完成，最大并发: 3
+2026-07-17 15:23:10 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:64869 - "GET /api/v1/system/config/setup/status HTTP/1.1" 200
+2026-07-17 15:23:10 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:53509 - "GET /api/v1/analysis/tasks?status=pending,processing,cancel_requested&limit=100 HTTP/1.1" 200
+2026-07-17 15:23:10 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:53509 - "GET /api/v1/analysis/tasks/stream HTTP/1.1" 200
+2026-07-17 15:23:10 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:64869 - "GET /api/v1/stocks/watchlist HTTP/1.1" 200
+2026-07-17 15:23:10 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:64869 - "GET /api/v1/analysis/tasks?status=pending,processing,cancel_requested&limit=100 HTTP/1.1" 200
+2026-07-17 15:23:10 | INFO     | src.storage | src\storage.py:1427 | [DecisionSignal] decision_profile migration stats: candidate_count=0 backfilled_count=0 guard_skipped_count=0 missing_metadata_count=0 missing_profile_count=0 invalid_json_count=0 non_object_count=0 invalid_profile_count=0 skipped_existing_profile_count=2
+2026-07-17 15:23:10 | INFO     | src.storage | src\storage.py:1221 | 数据库初始化完成: sqlite:///C:\Users\17146\Desktop\生产实习\RuyiDailyStockAnalysis\data\stock_analysis.db
+2026-07-17 15:23:10 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:63117 - "GET /api/v1/history?page=1&limit=20&start_date=2026-06-17&end_date=2026-07-17 HTTP/1.1" 200
+2026-07-17 15:23:10 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:53042 - "GET /api/v1/history/stocks?start_date=2026-04-18&end_date=2026-07-17 HTTP/1.1" 200
+2026-07-17 15:23:10 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:62648 - "GET /api/v1/history?page=1&limit=10&stock_code=MARKET&report_type=market_review HTTP/1.1" 200
+2026-07-17 15:23:11 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:62648 - "GET /api/v1/history/3 HTTP/1.1" 200
+2026-07-17 15:23:11 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:53042 - "GET /api/v1/history/3/diagnostics HTTP/1.1" 200
+2026-07-17 15:23:11 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:62648 - "GET /api/v1/history/3/news?limit=8 HTTP/1.1" 200
+2026-07-17 15:23:15 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:52778 - "GET /api/v1/analysis/tasks?status=pending,processing,cancel_requested&limit=100 HTTP/1.1" 200
+2026-07-17 15:23:15 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:62648 - "GET /api/v1/history?page=1&limit=20&start_date=2026-06-17&end_date=2026-07-17 HTTP/1.1" 200
+2026-07-17 15:23:15 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:53042 - "GET /api/v1/history/stocks?start_date=2026-04-18&end_date=2026-07-17 HTTP/1.1" 200
+2026-07-17 15:23:15 | INFO     | uvicorn.access | .venv\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py:485 | 127.0.0.1:63117 - "GET /api/v1/history?page=1&limit=10&stock_code=MARKET&report_type=market_review HTTP/1.1" 200

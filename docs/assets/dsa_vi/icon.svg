@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title>RuyiDailyStockAnalysis icon</title>
+  <desc>Ruyi curve, financial trend and AI quantitative node mark for ????.</desc>
+  <defs>
+    <linearGradient id="g" x1="10" y1="56" x2="54" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F766E"/>
+      <stop offset="0.52" stop-color="#F2B84B"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="8" y1="56" x2="56" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#092A2A"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#bg)"/>
+  <path d="M17 37 C18 24 30 20 35 29 C39 36 30 42 22 37 C31 50 49 43 49 28" fill="none" stroke="url(#g)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19 45 L29 35 L37 39 L48 23" fill="none" stroke="#F8D979" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="19" cy="45" r="3.2" fill="#14B8A6"/>
+  <circle cx="29" cy="35" r="3.2" fill="#F2B84B"/>
+  <circle cx="37" cy="39" r="3.2" fill="#F8D979"/>
+  <circle cx="48" cy="23" r="3.2" fill="#60A5FA"/>
+</svg>

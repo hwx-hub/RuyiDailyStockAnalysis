@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 128" role="img" aria-labelledby="title desc">
+  <title>???? RuyiDailyStockAnalysis dark logo</title>
+  <desc>Light logo for ???? by ???.</desc>
+  <defs>
+    <linearGradient id="g" x1="18" y1="104" x2="110" y2="16" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F766E"/>
+      <stop offset="0.52" stop-color="#F2B84B"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="12" y1="112" x2="116" y2="16" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B3B36"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#bg)"/>
+  <path d="M34 74 C36 49 59 41 69 58 C77 72 59 84 44 74 C62 99 98 85 98 56" fill="none" stroke="url(#g)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36 90 L56 70 L73 78 L96 46" fill="none" stroke="#F8D979" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="36" cy="90" r="6" fill="#14B8A6"/><circle cx="56" cy="70" r="6" fill="#F2B84B"/><circle cx="73" cy="78" r="6" fill="#F8D979"/><circle cx="96" cy="46" r="6" fill="#60A5FA"/>
+  <text x="144" y="58" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Arial, sans-serif" font-size="34" font-weight="800" fill="#F8FAFC">????</text>
+  <text x="146" y="92" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="650" letter-spacing="0" fill="#CBD5E1">RuyiDailyStockAnalysis</text>
+  <text x="146" y="116" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Arial, sans-serif" font-size="13" fill="#94A3B8">AI ?? ? ???? ? ???</text>
+</svg>
